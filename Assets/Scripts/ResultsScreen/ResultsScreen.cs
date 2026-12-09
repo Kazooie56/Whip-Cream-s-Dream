@@ -1,9 +1,8 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using TMPro;
 
-// Put this on an empty object in the results scene.
 public class ResultsScreen : MonoBehaviour
 {
     public TMP_Text youCollectedText;
@@ -13,7 +12,7 @@ public class ResultsScreen : MonoBehaviour
     public string titleScene = "TitleScreen";
 
     [Header("Timing")]
-    public float textDelay = 2f;                // wait before each section takes
+    public float textDelay = 1.5f;              // wait before each section takes
     public float updateInterval = 0.1f;         // seconds between each number
     public int randomNumberCount = 20;          // how many random numbers show before the real one
     public float resultDelay = 1.5f;            // wait after the real number before the happy / sad image
@@ -23,7 +22,11 @@ public class ResultsScreen : MonoBehaviour
     public string GoodResult = "GoodResult";    // names of the states in the Animator
     public string BadResult = "BadResult";
 
-    private bool finished;
+    public AudioClip drumRoll;
+    public AudioClip crowdYay;
+    public AudioClip crowdBoo;
+
+    private bool finished;                      // Esc only works from here on
 
     void OnEnable()
     {
@@ -37,6 +40,7 @@ public class ResultsScreen : MonoBehaviour
 
     void Start()
     {
+        // both text should be blank and then it should start
         youCollectedText.text = "";
         strawberryText.text = "";
         StartCoroutine(ShowResults());
@@ -50,39 +54,46 @@ public class ResultsScreen : MonoBehaviour
         yield return new WaitForSecondsRealtime(textDelay);
         strawberryText.text = "Strawberries: ";
 
+
+        // plays a drum roll as it spits out a new random number every updateInterval seconds
+        // then ends on the real one.
         yield return new WaitForSecondsRealtime(textDelay);
-        // random numbers first
+        AudioManager.Instance.PlaySFX(drumRoll);
         for (int i = 0; i < randomNumberCount; i++)
         {
+            
             yield return new WaitForSecondsRealtime(updateInterval);
-            strawberryText.text = "Strawberries = " + Random.Range(1, 101);   // 1 to 100 (the top number is excluded)
-        }
 
-        // then the real one
+            // 1 to 100 (the top number is excluded)
+            strawberryText.text = "Strawberries = " + Random.Range(1, 101);
+        }
         yield return new WaitForSecondsRealtime(updateInterval);
         strawberryText.text = "Strawberries = " + GameState.Strawberries;
 
+        // waits for a moment before showing whether you got the good or bad result
         yield return new WaitForSecondsRealtime(resultDelay);
 
         if (GameState.Strawberries >= strawberriesNeeded)
         {
+            AudioManager.Instance.PlaySFX(crowdYay);
             resultAnimator.Play(GoodResult);
         }
         else
         {
+            AudioManager.Instance.PlaySFX(crowdBoo);
             resultAnimator.Play(BadResult);
         }
 
-        finished = true;   // Esc only works from here on
+        finished = true;   
     }
 
     void Update()
     {
+        // If you press escape once it's over, reset all your saved data and load the title screen
         if (!finished || !pauseAction.action.WasPressedThisFrame())
         {
             return;
         }
-
         GameState.ResetAll();
         SceneFader.Instance.LoadScene(titleScene);
     }

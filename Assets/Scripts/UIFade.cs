@@ -8,11 +8,12 @@ public static class UIFade
     {
         float time = 0f;
 
+        // duration is 0.27f in CollectableUI and 0.5 in ScreenFader
         while (time < duration)
         {
             canvasGroup.alpha = Mathf.Lerp(start, end, time / duration);
 
-            // if this breaks, replace it with deltaTime
+            // we need unscaledDeltaTime for instructionsPaper and mayyyybe PauseMenu idk
             time += Time.unscaledDeltaTime;
             yield return null;
         }

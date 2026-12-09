@@ -746,7 +746,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4753c686253a8cc4a98e61c6fc267ccf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtons
-  sceneName: 
 --- !u!1 &1343796112
 GameObject:
   m_ObjectHideFlags: 0
@@ -874,7 +873,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleScreen
   buttonsGroup: {fileID: 1175987744}
-  titleMusic: {fileID: 8300000, guid: cf6a5528189df144bb8fe97977d49238, type: 3}
+  titleMusic: {fileID: 8300000, guid: f4adb88886daa8842a5e9e6f82fb5547, type: 3}
   crinkleSound: {fileID: 8300000, guid: 94f3e43686ac77948a31ca2dfe8cdaa1, type: 3}
 --- !u!95 &1425827536
 Animator:

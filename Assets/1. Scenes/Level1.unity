@@ -395,6 +395,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: a28029b4-1a7c-44ad-95f3-6b63a8b6f376
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -460,6 +464,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 99723c6c-6658-4271-aad4-3925e7a23bc4
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -525,6 +533,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: c666950d-3b76-4665-99d0-6a596d48df38
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -595,6 +607,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 10e29c41-cea5-49e0-88a1-f73b4afc101b
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -832,6 +848,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: ca12326d-ba64-4a7d-beab-f9a566666b24
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -907,6 +927,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 9139c809-3168-4b8e-9a4a-150529e345af
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -972,6 +996,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 56e5af2a-f6b5-4a4c-be3c-0cc4ce46208a
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -1042,6 +1070,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: c0143571-a10d-44cb-8d08-db6b63003540
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -1112,6 +1144,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: d0490b17-8300-4c00-84e8-95ad80c3142d
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -1182,6 +1218,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 8a090269-76ec-4bb4-8773-fa6ccfc5e54b
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -1310,9 +1350,9 @@ RectTransform:
   m_Father: {fileID: 629263593}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0.000030517578, y: -198.00003}
-  m_SizeDelta: {x: 920, y: -500}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 300}
+  m_SizeDelta: {x: 920, y: 581}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &211570590
 CanvasGroup:
@@ -1672,6 +1712,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: c188ae8c-af3b-484e-9d45-0071a2c7dfba
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -1764,6 +1808,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: c06eb283-7f53-42af-894f-93aa65cefadb
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -1936,6 +1984,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 5051ac85-5dfb-4bf2-a6f2-d3e5448c6a78
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -2009,7 +2061,7 @@ PrefabInstance:
     - target: {fileID: 3044121118174196775, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
       propertyPath: jumpSound
       value: 
-      objectReference: {fileID: 8300000, guid: ebc6f9230167f3743bcc7c0434811319, type: 3}
+      objectReference: {fileID: 8300000, guid: d105896b9bea88e4bac88fe1560ac469, type: 3}
     - target: {fileID: 3044121118174196775, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
       propertyPath: playerSpeed
       value: 7.5
@@ -2433,6 +2485,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1391869257571458326, guid: 0d03b7507321c2143aeef98427f0e623, type: 3}
+      propertyPath: paperSlide
+      value: 
+      objectReference: {fileID: 8300000, guid: 8c7aaa1cb3bba5548b6b646b478eb0e1, type: 3}
     - target: {fileID: 3478629911533259646, guid: 0d03b7507321c2143aeef98427f0e623, type: 3}
       propertyPath: m_LocalPosition.x
       value: 631.69495
@@ -2718,7 +2774,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Text goes here
+  m_text: Text goes here.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d20cd8f7b3a129e4eb610368bbbbfc8c, type: 2}
   m_sharedMaterial: {fileID: -1843297989900701102, guid: d20cd8f7b3a129e4eb610368bbbbfc8c, type: 2}
@@ -2806,6 +2862,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: ec52e9a3-bb58-4c73-a3fc-e5f4f00bd3e1
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -2960,6 +3020,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: bd6ac89e-6d63-440f-baf2-aa36c9db57f5
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3124,6 +3188,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 60793ad1-c02f-4dc9-99cc-27d6987cbe2c
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3199,6 +3267,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 36646d26-a016-4f64-b44a-3e6da86bf219
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3353,6 +3425,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: e22770cc-7c29-4b32-bd50-ad96910f202d
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3418,6 +3494,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: f6c62059-4db4-40ae-bb37-9bfb89430445
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3488,6 +3568,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 0e490720-ae5b-4f24-89ac-53a839f1a4d9
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3605,6 +3689,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: bf70207f-7078-4bae-aff0-ec00b1576489
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3707,6 +3795,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: f9473c26-8ebb-4b88-8a76-7901f0643212
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3772,6 +3864,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 0c5efc94-f3c5-4f05-92e2-7ccbb6164c1e
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3926,6 +4022,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 6b0730ac-f763-4181-a60f-14f029b624bf
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -3996,6 +4096,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: be11b7d7-4d74-419f-9772-a9ec4bea2d5c
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4092,6 +4196,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: f6cc603d-f48b-4688-8b9a-5863459b894c
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4157,6 +4265,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 861ff837-563a-4972-a7fe-05b9e1dcd56b
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4227,6 +4339,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: ab2cabca-e99c-4001-8626-b3512579d163
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4302,6 +4418,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 03eef849-1df5-4735-857e-75fc94c4d72a
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4569,6 +4689,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: be45ea1f-54ca-42db-98c2-cff3e96eb1c7
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4676,6 +4800,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: b41a0b69-09bc-4938-8c4b-b3ab97e0f694
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -4890,6 +5018,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 103a608a-1893-4414-a0a5-4ddeb45295c6
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -5143,6 +5275,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 99cebd26-e7d7-41df-8f22-16f37df6fbe4
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -5681,6 +5817,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 91aefc99-1812-4b62-a176-98310e5eff76
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -5751,6 +5891,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 35fa8b91-2d39-4335-a5ff-a8a10b65bcac
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -6099,6 +6243,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 290a040e-dbaf-42ca-9aae-e4a77a8ca90c
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -6190,7 +6338,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4753c686253a8cc4a98e61c6fc267ccf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIButtons
-  sceneName: 
 --- !u!114 &981099350
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6291,9 +6438,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
   pauseAction: {fileID: 4682552386758088317, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   pausePanel: {fileID: 629263592}
+  pauseMenuUI: {fileID: 0}
+  customCursor: {fileID: 0}
   strawberryText: {fileID: 7233179}
   pauseSound: {fileID: 8300000, guid: 9651c7deff2492a4791017f498153b49, type: 3}
-  pauseMusic: {fileID: 8300000, guid: 45acd092dd1dad248967ca1af9dfda30, type: 3}
+  pauseMusic: {fileID: 8300000, guid: 797e0409fc17f504682b6dff2d1b7fbe, type: 3}
   disableWhilePaused:
   - {fileID: 2137531621}
   - {fileID: 1831303216}
@@ -6319,7 +6468,6 @@ MonoBehaviour:
   playerMovement: {fileID: 1831303216}
   nearbyNPC: {fileID: 0}
   canTalk: 1
-  paperSlide: {fileID: 8300000, guid: 8c7aaa1cb3bba5548b6b646b478eb0e1, type: 3}
 --- !u!1 &984238174
 GameObject:
   m_ObjectHideFlags: 0
@@ -8168,6 +8316,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 5463770d-1dfe-4804-84e0-b4aa866c1b10
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -8238,6 +8390,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: c1f5ba60-3b9f-4f05-8dd3-a111c264cbd1
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -8548,6 +8704,11 @@ MonoBehaviour:
   sentence: Did you collect all the Strawberries you wanted?
   sceneToLoad: ResultsScreen
   prompt: {fileID: 958241024}
+  minigameId: 
+  goodResult: 
+  okayResult: 
+  badResult: 
+  terribleResult: 
 --- !u!65 &1101218048
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8614,6 +8775,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 54818379-d27f-4078-924b-b6dccf1360cc
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -9952,6 +10117,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 11a42dda-3cf1-4a27-a5be-652d2c18295e
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10180,6 +10349,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: cd6ef32c-462d-44dd-b300-3467ec4f7e64
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10250,6 +10423,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: b16d7746-1631-44db-a23e-025320d687d2
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10315,6 +10492,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 3d6ebb9e-f2bd-4cec-8f1d-8302baad8ed4
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10476,6 +10657,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 4bc9084a-04d0-4ac2-8eee-f7549831c433
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10541,6 +10726,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 0d8f1c6a-9031-442a-998d-188070f72631
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10731,6 +10920,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 0f650b0f-4095-4186-8767-0b10c32c074b
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -10991,6 +11184,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 2f5673d8-7fdd-4a15-bf31-a0f9579e2430
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -11061,6 +11258,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 37ec10f6-6ffe-4529-97b9-ff6afe3e5a57
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -11653,7 +11854,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8487e494ff596334d8491c10da241790, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneMusic
-  music: {fileID: 8300000, guid: bbc74aa3680f6d3489e977d79901acee, type: 3}
+  music: {fileID: 8300000, guid: b63f1234315ba374d823985c8607707b, type: 3}
 --- !u!4 &1305694645
 Transform:
   m_ObjectHideFlags: 0
@@ -11949,6 +12150,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: f4514b91-69e4-4f61-8e0e-69fe7cd43b48
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12019,6 +12224,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: ac43825f-02b1-4e84-bd79-8b8e24bae41e
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12084,6 +12293,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 183792d3-59ab-4c68-88c8-b26e5d14da12
+      objectReference: {fileID: 0}
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: strawberrySound
+      value: 
+      objectReference: {fileID: 8300000, guid: 9a712d2b882c35641bd00f7811e07a66, type: 3}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12274,6 +12491,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: fcd15393-acb9-40ae-a4bd-39948f4c1b6b
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12344,6 +12565,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 2d4556e1-585e-4c25-8c6e-3b115fee7e17
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12486,6 +12711,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 730c0042-e8f6-4cec-ad59-7b9cbd602579
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12635,6 +12864,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 0b19aadc-d5cd-4766-a78b-9ae20d1fc7c8
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -12888,6 +13121,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 044a2e63-9c9e-4cd1-9e39-90b58ae1d557
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -13352,6 +13589,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 56f9c988-0384-4ee7-a0a9-392018cd6ba9
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15281,6 +15522,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: b5b0af68-4030-4ff0-8861-69ce8a8c2834
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15346,6 +15591,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 7e7cdf10-a5f2-4313-a899-8e7857fa31f6
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15416,6 +15665,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: e916ef22-814f-4be8-92da-aea346680161
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15542,6 +15795,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: b4e49ad1-4558-484e-9bcd-8f4b543b3323
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15636,7 +15893,6 @@ MonoBehaviour:
   player: {fileID: 1831303215}
   disableWhileFrozen:
   - {fileID: 1831303216}
-  okayCountsAsWin: 1
   strawberryPrefab: {fileID: 5056408266846635557, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
   strawberryCount: 10
   spawnInterval: 0.15
@@ -15649,6 +15905,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onBad:
+    m_PersistentCalls:
+      m_Calls: []
+  onTerrible:
     m_PersistentCalls:
       m_Calls: []
 --- !u!4 &1702264619
@@ -15674,6 +15933,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 7ca91bce-0d8a-4e60-a6dc-c26e08deb61e
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15807,6 +16070,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 1b059323-d76a-48b7-b3b0-065bbd5c53a2
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -15987,6 +16254,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: f616dd08-36c0-4107-acb8-c3d480348359
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16062,6 +16333,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 7e0d2524-57c7-45d0-ab8c-390c10e54664
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16136,8 +16411,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c1041cc06f7eed49884dda233db1f9f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FootstepSounds
-  footstep1: {fileID: 8300000, guid: 454f513d301d59e4fb1d07679fd1a97f, type: 3}
-  footstep2: {fileID: 8300000, guid: cf7ab8f47e19f3c469892e0211eda38a, type: 3}
+  footstep1: {fileID: 8300000, guid: a1f0e4afe8087cc4d8b766a6192cdb37, type: 3}
+  footstep2: {fileID: 8300000, guid: e225ff3f8d452f14b81acb93fe59dfdd, type: 3}
 --- !u!1001 &1823731741
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16146,6 +16421,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 88dab58a-bd10-41b4-89e4-19afab8bcb24
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16211,6 +16490,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 3dd52664-6483-491d-aebb-79008d1e2cf1
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16276,6 +16559,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 97bd2c70-ffe4-41f7-b752-788ed312055a
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16528,6 +16815,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 77f722ae-fa8e-44a3-abd6-de86bf66a74e
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16593,6 +16884,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 7dceee75-1f0a-40a2-aed6-f1ee2bd0a6f9
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16825,6 +17120,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: ee2982b5-59f3-44f4-b450-e9fcff174c0a
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -16895,6 +17194,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 87254852-2ba8-473e-96bc-54b54e5b0584
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -17425,6 +17728,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 8bba1b3c-20ae-4169-af3b-fa061f3d2e21
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -17490,6 +17797,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 965881f1-da07-45d0-aa8d-eb6d4d188f26
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -17562,6 +17873,20 @@ PrefabInstance:
     - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
       propertyPath: sentence
       value: Watch a movie with me LMAO
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: badResult
+      value: Sigh. I invite you to a movie and you just get up and leave you dumb
+        little baby LOL.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: goodResult
+      value: That was fun! We should watch movies another time! I got something for
+        you!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: minigameId
+      value: Movie
       objectReference: {fileID: 0}
     - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
       propertyPath: sceneToLoad
@@ -17706,6 +18031,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 81976219-4b08-476a-b462-6cf31912b952
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -19496,6 +19825,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 2edacb80-d51a-415e-9787-3d4f4b70683c
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -19593,6 +19926,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: d7aeeb5b-744a-4f39-983e-9c41f6f17c2f
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -19658,6 +19995,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 9bd5b624-8579-4a74-a1cf-a08c45e11548
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -19789,6 +20130,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: 8d98853a-735a-4ab9-95e5-2ac28e6369bc
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -19854,6 +20199,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1508930793}
     m_Modifications:
+    - target: {fileID: 917073874972656634, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
+      propertyPath: id
+      value: ab9ccde5-9675-495f-9252-e8b21d21286f
+      objectReference: {fileID: 0}
     - target: {fileID: 1320765918966431444, guid: 3a6d59938273b9c41b1e78c340ca4dfc, type: 3}
       propertyPath: cameraTransform
       value: 
@@ -20164,8 +20513,69 @@ PrefabInstance:
       value: Make me tea NOW!!!!!!!!!!!!!
       objectReference: {fileID: 0}
     - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: badResult
+      value: ...I AIN'T DRINKIN THIS!!!! WHAT ARE YOU TWO YEARS OLD????? I DON'T
+        CARE THAT YOU'RE THREE, IT IS NOT AN EXCUSE, DO IT AGAIN!!!!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: goodResult
+      value: Wowie zowie!!! This is the peakest tea EVER!!!!!!
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: minigameId
+      value: Tea
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: okayResult
+      value: Tea's okay I guess, I'll give you all of my 10 strawberries.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
       propertyPath: sceneToLoad
       value: TristanGame
+      objectReference: {fileID: 0}
+    - target: {fileID: 3111452282065863443, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
+      propertyPath: terribleResult
+      value: 'Here''s the thing, here''s where you f***** up you ugly, gross a**,
+        disgusting abominable pink goblin mixed with a f****** demon.This is what
+        you don''t understand.
+
+
+
+        You f***** up my tea big time and yet the
+        only time you''re gonna get any kind of strawberries is when you obsess over
+        me you ugly a**, worthless fat, obese a** waste of life a** cake!
+
+
+
+        You
+        keep tossing out your motherf***** good ingredients in EVERY tea you make!
+        You sit on your a** and do nothing! You don''t work out, you don''t do s***,
+        I don''t even know if you work you stupid cake. You prob- you look like one
+        of them cakes that you find in the front row everytime you visit the Atlantic
+        Superstore.
+
+
+
+        Like, don''t this cake look like somethin you''d see
+        sitting behind glass next to some mario cake using renders from 2011? Probably
+        was put on display in 2011 too. They always get these ugly useless cakes
+        to feed to other worthless people so they can continue to serve zero purpose
+        to society! Like, what other purpose would this cake serve society?
+
+
+
+        You
+        are a worthless, ugly a**, strawberry chasing, pink. look at you! Imagine
+        having a crooked nose, ugly fat a** Yoda ears, rest in peace. A f***** up
+        grimy a**, Patrick Star lookin unkempt hair.
+
+
+
+        Blush drawn on in
+        2 seconds, because it looks like whoever drew you has consumed of lead, mercury
+        and dish detergent, s***** a** greasy mcdonalds...well actually no. Mcdonalds
+        is pretty awesome it''s not s*****. But uhh...Oreo cookies... whatever. You''re
+        lucky I don''t laser beam the hell out of you.'
       objectReference: {fileID: 0}
     - target: {fileID: 3171761771159309138, guid: 5985a913697b15847b7cfa1311eabb01, type: 3}
       propertyPath: m_LocalPosition.x

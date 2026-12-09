@@ -6,14 +6,19 @@ using TMPro;
 // NOTE: MAKE SURE IT'S NOT ON THE PAUSE MENU ITSELF OR IT WON'T WORK
 public class PauseMenu : MonoBehaviour
 {
+
     public InputActionReference pauseAction;    // pause button / Esc
     public GameObject pausePanel;               // everything that should show up when paused
+    public GameObject pauseMenuUI;
+    public GameObject customCursor;             // the GameObject with CustomCursor on it
     public TMP_Text strawberryText;             // strawberry count text if necessary
-    public AudioClip pauseSound;                
-    public AudioClip pauseMusic;
 
-    private AudioClip levelMusic;
-    private float levelMusicTime;
+
+    // Audio
+    public AudioClip pauseSound;                // Pause Sound
+    public AudioClip pauseMusic;                // Pause Music
+    private AudioClip levelMusic;               // finds and saves the level Music when paused
+    private float levelMusicTime;               // how far into the level music we are
 
     public MonoBehaviour[] disableWhilePaused;
 
@@ -62,11 +67,19 @@ public class PauseMenu : MonoBehaviour
     {
         isPaused = true;
         Time.timeScale = 0f;
+
+        // This makes it so that it fixes an issue in the scene with the customCursor and that's it
+        if (customCursor != null)
+            customCursor.SetActive(false);
+
+        if (pauseMenuUI != null)
+            pauseMenuUI.SetActive(true);
+
         AudioManager.Instance.PlaySFX(pauseSound);
 
         if (pauseMusic != null)
         {
-            // remember what was playing and where, so we can go back to it
+            // remember what was playing and and at what point in the song, so we can go back to it
             levelMusic = AudioManager.Instance.musicSource.clip;
             levelMusicTime = AudioManager.Instance.musicSource.time;
 
@@ -89,6 +102,12 @@ public class PauseMenu : MonoBehaviour
     {
         isPaused = false;
         Time.timeScale = 1f;
+
+        if (pauseMenuUI != null)
+            pauseMenuUI.SetActive(false);
+
+        if (customCursor != null)
+            customCursor.SetActive(true);
 
         if (pauseMusic != null)
         {

@@ -1,29 +1,23 @@
-public enum MinigameOutcome { None, Bad, Okay, Good }
+// This enum needs to be written outside the class so it doesn't belong to it anymore
+public enum MinigameOutcome
+{
+    None,       // You didn't come from a minigame
+    Bad,        // You took a fat L
+    Okay,       // Good enough to pass
+    Good,       // Perfect
+    Terrible    // You did the worst possible
+}
 
 // Static, so it survives scene loads (same idea as SceneHistory).
 // Any minigame writes its result here, Level1 reads and clears it on arrival.
 public static class MinigameResultData
 {
+    // this is the info for the new minigame you just came from
     public static string MinigameId = "";
     public static MinigameOutcome Outcome = MinigameOutcome.None;
     public static int Score;
 
-    // Minigames that have already paid out their reward. Not cleared by Clear().
-    private static readonly System.Collections.Generic.HashSet<string> rewarded =
-        new System.Collections.Generic.HashSet<string>();
-
-    public static bool HasPending => Outcome != MinigameOutcome.None;
-
-    public static bool HasBeenRewarded(string minigameId) => rewarded.Contains(minigameId);
-    public static void MarkRewarded(string minigameId) => rewarded.Add(minigameId);
-
-    // Call this from GameState.ResetAll() so a new game can earn rewards again.
-    public static void ResetAll()
-    {
-        Clear();
-        rewarded.Clear();
-    }
-
+    // completed minigames call this to give their information of how it went
     public static void Submit(string minigameId, MinigameOutcome outcome, int score = 0)
     {
         MinigameId = minigameId;
@@ -31,6 +25,10 @@ public static class MinigameResultData
         Score = score;
     }
 
+    // returns true so long as your Minigame has an outcome as long as it isn't None
+    public static bool HasPending() => Outcome != MinigameOutcome.None;
+
+    // Clears the most recent result.
     public static void Clear()
     {
         MinigameId = "";

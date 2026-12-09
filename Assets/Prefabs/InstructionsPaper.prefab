@@ -230,4 +230,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FreezePaper
   paper: {fileID: 4219488300040501229}
   slideDuration: 0.4
+  slideDistance: 7000
+  instructionsMusic: {fileID: 8300000, guid: 17a1e8b36f5d8aa439e0c1b173f948a0, type: 3}
+  levelMusic: {fileID: 0}
   scriptsToPause: []

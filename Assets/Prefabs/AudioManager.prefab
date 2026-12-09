@@ -307,3 +307,4 @@ MonoBehaviour:
   musicSource: {fileID: 8836478850421327258}
   sfxSource: {fileID: 8110759673713911405}
   buttonClickSound: {fileID: 8300000, guid: 9651c7deff2492a4791017f498153b49, type: 3}
+  paperSlide: {fileID: 8300000, guid: 8c7aaa1cb3bba5548b6b646b478eb0e1, type: 3}

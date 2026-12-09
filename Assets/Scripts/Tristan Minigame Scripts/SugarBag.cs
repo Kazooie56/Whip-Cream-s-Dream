@@ -7,18 +7,14 @@ public class SugarBag : MonoBehaviour
 {
     [Header("References")]
     public Transform spout;
-    public GameObject sugarPrefab;   // small circle with Rigidbody2D, CircleCollider2D, TastyItem (isSugar ticked)
+    public GameObject sugarPrefab;
 
     [Header("Pouring")]
     public int maxSugar = 100;
     public float sugarPerSecond = 20f;
-
-    [Tooltip("0 = pours once spout points sideways, 1 = only when pointing straight down.")]
-    [Range(0f, 1f)] public float pourThreshold = 0.3f;
-
     public float spawnSpeed = 1f;    // small push out of the spout
-    public float particleLifetime = 15f; // cleans up sugar that misses the cup
 
+    public float pourThreshold = -0.3f;  // down is -1, 0 is horizontal, changing this makes it easier/harder to pour sugar
     private int remaining;
     private float spawnTimer;
 
@@ -29,38 +25,30 @@ public class SugarBag : MonoBehaviour
 
     private void Update()
     {
-        if (remaining <= 0)
+        // if out of suger, or it's not tilted enough, stop
+        if (remaining <= 0 || spout.up.y >= pourThreshold)
             return;
-
-        // How much the spout points downward: 1 = straight down, 0 = sideways, -1 = up.
-        float downness = Vector2.Dot(spout.up, Vector2.down);
-
-        if (downness < pourThreshold)
-        {
-            spawnTimer = 0f;
-            return;
-        }
 
         spawnTimer += Time.deltaTime;
-        float interval = 1f / sugarPerSecond;
 
-        while (spawnTimer >= interval && remaining > 0)
+        // if it's been longer than 0.05 seconds, reset timer and make a sugar
+        if (spawnTimer >= 1f / sugarPerSecond)
         {
-            spawnTimer -= interval;
+            spawnTimer = 0f;
             SpawnSugar();
         }
     }
 
     private void SpawnSugar()
     {
-        Vector2 jitter = Random.insideUnitCircle * 0.05f;
-        GameObject grain = Instantiate(sugarPrefab, (Vector2)spout.position + jitter, Quaternion.identity);
+        // Creating the sugar
+        GameObject grain = Instantiate(sugarPrefab, spout.position, Quaternion.identity);
 
+        // apply the force as it leaves the bag
         Rigidbody2D rb = grain.GetComponent<Rigidbody2D>();
-        if (rb != null)
-            rb.linearVelocity = spout.up * spawnSpeed; // use rb.velocity on Unity 2022 or older
+        rb.linearVelocity = spout.up * spawnSpeed;
 
-        Destroy(grain, particleLifetime);
+        // subtract one from bag
         remaining--;
     }
 }

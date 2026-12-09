@@ -73,6 +73,5 @@ public class SceneFader : MonoBehaviour
 
         canvasGroup.blocksRaycasts = false;
         isLoading = false;
-
     }
 }

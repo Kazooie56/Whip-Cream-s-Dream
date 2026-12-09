@@ -1,36 +1,35 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
-using TMPro;
 
 public class MovieMinigame : MonoBehaviour
 {
     [Header("Input")]
     public InputActionReference talkAction;      // your Jump action
+    //public InputActionReference talkAction2;   // Left Click
 
     [Header("Gameplay Values")]
     public float movieLength = 120f;             // seconds (2 minutes)
-
     // Meters, all go from 0 - 1
     public float conversationFillRate = 0.03f;   // holding space
-    public float backgroundNoiseAnger = 0.015f;  // when Grace is trying to watch the movie
+    public float backgroundNoiseAnger = 0.015f;  // talking when Grace isn't looking
     public float caughtTalkingAnger = 1f;        // talking in Grace's face
     public float GraceCalmingRate = 0.05f;       // while not talking
 
-    public string angryParameter = "Angry";     // bool for the animator
-    public float angryThreshold = 0.8f;        // when angry animations play
-    private bool graceAngry;
+    public string angryParameter = "Angry";      // bool for the animator
+    public float angryThreshold = 0.75f;         // when angry animations play
+    private bool graceAngry;                     // another bool for the animater
 
     [Header("Grace Looking")]
-    public float minTimeBetweenLooks = 1f;      // how long before she looks
-    public float maxTimeBetweenLooks = 8f;
-    public float minLookDuration = 1f;        // How long she stares
+    public float minTimeBetweenLooks = 0.1f;      // how long before she looks
+    public float maxTimeBetweenLooks = 7f;
+    public float minLookDuration = 1.5f;        // How long she stares
     public float maxLookDuration = 3f;
 
     [Header("UI")]
     public Slider conversationBar;
     public Slider angerBar;
-    public TMP_Text timerText;
+    public Image timerImage;
     public GameObject winPanel;
     public GameObject losePanel;
 
@@ -40,13 +39,26 @@ public class MovieMinigame : MonoBehaviour
     public Animator playerAnimator;
     public string talkingParameter = "Talking";  // bool on the player's animator
 
+    [Header("Lose Sequence")]
+    public GameObject loseAnimation;             // the world space sprite with the lose Animator (starts disabled)
+    public GameObject[] hideOnLose;              // player, Grace, the bars, the timer...
+    public MonoBehaviour[] disableOnLose;        // put PauseMenu here so you can't pause
+
     [Header("Return")]
     public UIButtons sceneLoader;
     public string returnScene = "Level1";
     public string minigameId = "Movie";
 
+    public WinAnimation winAnimation;
+
     // Three States. Playing, Win, and Lose. Start as Playing
-    private enum State { Playing, Won, Lost }
+    private enum State 
+    { 
+        Playing,        // used to determine game over
+        Won, 
+        Lost 
+    }
+
     private State state = State.Playing;
 
     // three floats for each of the meters
@@ -60,11 +72,13 @@ public class MovieMinigame : MonoBehaviour
     private void OnEnable()
     {
         talkAction.action.Enable();
+        //talkAction2.action.Enable();
     }
 
     private void OnDisable()
     {
         talkAction.action.Disable();
+        //talkAction2.action.Disable();
     }
 
     private void Start()
@@ -94,7 +108,7 @@ public class MovieMinigame : MonoBehaviour
             return;
 
         // You are talking if you hold Jump / Space bar.
-        bool talking = talkAction.action.IsPressed();
+        bool talking = talkAction.action.IsPressed(); 
 
         UpdateGrace();
 
@@ -152,7 +166,7 @@ public class MovieMinigame : MonoBehaviour
         // timer goes down, 
         lookTimer -= Time.deltaTime;
 
-        // if it's not 0, then ignore the rest
+        // don't continue unless it's not greater than 0
         if (lookTimer > 0f)
         {
             return;
@@ -183,25 +197,28 @@ public class MovieMinigame : MonoBehaviour
         {
             angerBar.value = anger;
         }
-
-
-        if (timerText != null)
+        if (timerImage != null)
         {
-            // basically turns the time remaining to round up always, then into a string for the text
-            timerText.text = Mathf.CeilToInt(timeLeft).ToString();
+            // 1 when the movie starts, 0 when it ends
+            timerImage.fillAmount = timeLeft / movieLength;
         }
     }
 
+    // Toggles when Grace uses the angry sprites
     private void UpdateGraceAngry()
     {
+        // bool is set to true when anger > angryThreshold
         bool nowAngry = anger > angryThreshold;
 
         // only tell the Animator when it actually changes
-        if (nowAngry == graceAngry)
+        // bools are false by default, so they would be equivalent until the above line of code is true.
+        if (nowAngry == graceAngry) 
             return;
 
+        // graceAngry is now true
         graceAngry = nowAngry;
 
+        // makes the animatorbool angry set to graceAngry, which is now true
         if (graceAnimator != null)
             graceAnimator.SetBool(angryParameter, graceAngry);
     }
@@ -211,22 +228,50 @@ public class MovieMinigame : MonoBehaviour
         if (won)
         {
             state = State.Won;
+
+            if (winPanel != null)
+            {
+                winPanel.SetActive(true);
+                winAnimation.Play();
+            }
         }
         else
         {
             state = State.Lost;
+            StartLoseSequence();
         }
 
-        if (won && winPanel != null)
-        {
-            winPanel.SetActive(true);
-        }
-
-        if (!won && losePanel != null)
-        {
-            losePanel.SetActive(true);
-        }
-
+        // if you win, good, no win, bad
         MinigameResultData.Submit(minigameId, won ? MinigameOutcome.Good : MinigameOutcome.Bad);
+    }
+
+    // Plays the lose animation. Its Animation Events play the sounds and show the lose screen at the end.
+    private void StartLoseSequence()
+    {
+        // no music during the lose animation. The scene's SceneMusic starts it again after a restart.
+        AudioManager.Instance.StopMusic();
+
+        // hide the player, Grace, the HUD...
+        foreach (GameObject obj in hideOnLose)
+        {
+            if (obj != null)
+                obj.SetActive(false);
+        }
+
+        // switch off things like the PauseMenu so Esc does nothing
+        foreach (MonoBehaviour script in disableOnLose)
+        {
+            if (script != null)
+                script.enabled = false;
+        }
+
+        if (loseAnimation != null)
+        {
+            loseAnimation.SetActive(true);
+        }
+        else if (losePanel != null)
+        {
+            losePanel.SetActive(true);   // no animation assigned, so just show the lose screen
+        }
     }
 }

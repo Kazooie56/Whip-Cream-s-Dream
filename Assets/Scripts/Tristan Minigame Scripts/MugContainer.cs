@@ -7,7 +7,6 @@ public class CupTrigger : MonoBehaviour
     public AudioClip AddedSugar;
     public AudioClip AddedItem;
 
-
     private void OnTriggerEnter2D(Collider2D other)
     {
         // grabs objects with rigidbodies, ignores if there are none.

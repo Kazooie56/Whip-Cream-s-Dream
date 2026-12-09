@@ -1,7 +1,5 @@
 using UnityEngine;
 
-// For minigames that only end in a win or a loss (e.g. the movie minigame).
-// Hook SubmitWin() to the button on the win panel and SubmitLose() to the one on the lose panel.
 public class GraceWinButton : MonoBehaviour
 {
     [Header("References")]
@@ -9,12 +7,14 @@ public class GraceWinButton : MonoBehaviour
     public string returnScene = "Level1";
     public string minigameId = "Movie";
 
+    // This is on the win button
     public void SubmitWin()
     {
         MinigameResultData.Submit(minigameId, MinigameOutcome.Good);
         sceneLoader.LoadScene(returnScene);
     }
 
+    // this is on the quit button
     public void SubmitLose()
     {
         MinigameResultData.Submit(minigameId, MinigameOutcome.Bad);

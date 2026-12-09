@@ -7,6 +7,7 @@ public class InstructionsPaper : MonoBehaviour
     public RectTransform paper;
 
     public float slideDuration = 0.4f;   // seconds.
+    public float slideDistance = 7000f;
 
     [Header("Music")]
     public AudioClip instructionsMusic;
@@ -15,21 +16,14 @@ public class InstructionsPaper : MonoBehaviour
     [Header("Scripts Disabled")]
     public MonoBehaviour[] scriptsToPause;
 
-    private bool dismissing;
+    private bool dismissing;        // a bool for when we have begun the slide away animation
     private bool frozen;
-
-    private void Awake()
-    {
-        if (paper == null)
-            paper = GetComponent<RectTransform>();
-    }
 
     private void Start()
     {
+        // make active, play music, freeze game and frozen = true
         paper.gameObject.SetActive(true);
-
         AudioManager.Instance.PlayMusic(instructionsMusic);
-
         Time.timeScale = 0f;
         frozen = true;
 
@@ -42,6 +36,7 @@ public class InstructionsPaper : MonoBehaviour
 
     private void Update()
     {
+        // don't start dupe coroutines
         if (dismissing)
             return;
 
@@ -52,10 +47,14 @@ public class InstructionsPaper : MonoBehaviour
     // Reads the devices directly, so it doesn't depend on any input actions being enabled.
     private bool ConfirmPressed()
     {
-        bool click = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
-        bool space = Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame;
+        // If you left click or press space bar
+        if (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame)
+            return true;
 
-        return click || space;
+        if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
+            return true;
+
+        return false;
     }
 
     private IEnumerator SlideOutAndUnfreeze()
@@ -63,22 +62,15 @@ public class InstructionsPaper : MonoBehaviour
         dismissing = true;
         AudioManager.Instance.PlayPaperSlide();
 
-        RectTransform parent = paper.parent as RectTransform;
         Vector2 start = paper.anchoredPosition;
-        float distance = parent.rect.height + paper.rect.height;   // far enough to be fully off screen
-        Vector2 end = start + Vector2.down * distance;
+        Vector2 end = start + Vector2.down * slideDistance;
 
-        float duration = Mathf.Max(0.01f, slideDuration);
-        float t = 0f;
+        float timer = 0f;
 
-        while (t < 1f)
+        while (timer < slideDuration)
         {
-            t += Time.unscaledDeltaTime / duration;   // unscaled, because timeScale is 0 right now
-
-            float eased = Mathf.Clamp01(t);
-            eased *= eased;                            // ease-in: starts slow, speeds up, like it's falling away
-
-            paper.anchoredPosition = Vector2.LerpUnclamped(start, end, eased);
+            timer += Time.unscaledDeltaTime;   // unscaled, because timeScale is 0 right now
+            paper.anchoredPosition = Vector2.Lerp(start, end, timer / slideDuration);
             yield return null;
         }
 
@@ -94,8 +86,8 @@ public class InstructionsPaper : MonoBehaviour
 
         AudioManager.Instance.PlayMusic(levelMusic);
 
-        // ...and hide the paper LAST. If this script is on the paper, SetActive(false) stops the coroutine,
-        // so nothing placed after this line would run.
+        // SetActive(false) stops the coroutine
+        // so nothing placed after this line will work.
         paper.gameObject.SetActive(false);
     }
 

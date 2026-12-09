@@ -21,7 +21,7 @@ public class ObjectGrabber : MonoBehaviour
     public float rotateSpeed = 180f;                 // degrees per second at full speed
     public float rotateAcceleration = 720f;          // how quickly it speeds up / slows down
 
-    private Rigidbody2D heldBody;
+    private Rigidbody2D heldBody;                   // Whatever it is that you're currently holding
     private TargetJoint2D joint;                    // Weird name but it's basically the new location the physics wants to take it.
     private float rotationInput;
 
@@ -89,7 +89,7 @@ public class ObjectGrabber : MonoBehaviour
 
     private void TryGrab(Vector2 mouseWorld)
     {
-        // If the mouse's raycast overlaps with any layer tagged grabbable
+        // If the mouse's point overlaps with any layer tagged grabbable
         Collider2D hit = Physics2D.OverlapPoint(mouseWorld, grabbableLayers);
         if (hit == null)
             return;
@@ -99,8 +99,12 @@ public class ObjectGrabber : MonoBehaviour
         if (body == null || body.bodyType != RigidbodyType2D.Dynamic)
             return;
 
+        // makes whatever you're
         heldBody = body;
         heldBody.WakeUp();
+
+        if (heldBody.TryGetComponent(out GrabSound grabSound))
+            grabSound.OnGrabbed();
 
         // This one is the actual joint
         joint = heldBody.gameObject.AddComponent<TargetJoint2D>();
@@ -121,6 +125,9 @@ public class ObjectGrabber : MonoBehaviour
 
     private void Release()
     {
+        if (heldBody != null && heldBody.TryGetComponent(out GrabSound grabSound))
+            grabSound.OnReleased();
+
         // the joint created on grab gets deleted
         if (joint != null)
             Destroy(joint);

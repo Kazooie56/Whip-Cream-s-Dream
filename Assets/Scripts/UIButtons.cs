@@ -1,21 +1,12 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
 
 public class UIButtons : MonoBehaviour
 {
-    public string sceneName;
-
-    private void Awake()
-    {
-        if (!string.IsNullOrEmpty(sceneName) && TryGetComponent(out Button button))
-            button.onClick.AddListener(() => LoadScene(sceneName));
-    }
-
     // WARNING: NEEDS SCENEFADER IN THE SCENE TO WORK.
     public void LoadScene(string scene)
     {
-        // SceneHistory's string will be overridden by the current scene's name before loading the new one
+        // SceneHistory's previous scene becomes the current one before we actually move
         SceneHistory.PreviousScene = SceneManager.GetActiveScene().name;
 
         // This gives the player it's rotation and position to save.

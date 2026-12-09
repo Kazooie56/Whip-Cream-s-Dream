@@ -6,36 +6,37 @@ using UnityEngine.Events;
 public class MinigameReturnHandler : MonoBehaviour
 {
     [Header("Player")]
-    public Transform player;
+    public Transform player;                // for where to drop the berries
     public Behaviour[] disableWhileFrozen;
 
     [Header("Reward")]
-    public bool okayCountsAsWin = false;   // tea minigame: should 'Okay' also earn strawberries?
     public GameObject strawberryPrefab;    // spawns on win
     public int strawberryCount = 10;       // how many
     public float spawnInterval = 0.2f;
     public float startDelay = 0.75f;       // lets the fade-in and position restore finish
     public float settleTime = 0.75f;        // wait after the last drop before unfreezing
 
-    [Header("Reactions (optional)")]
+    [Header("Reactions")]
     public UnityEvent onGood;
     public UnityEvent onOkay;
     public UnityEvent onBad;
+    public UnityEvent onTerrible;
 
     // Other Level1 scripts can read these after arrival (e.g. to change dialogue).
-    public static string LastMinigameId { get; private set; } = "";
-    public static MinigameOutcome LastOutcome { get; private set; } = MinigameOutcome.None;
+    public static string LastMinigameId = "";
+    public static MinigameOutcome LastOutcome = MinigameOutcome.None;
 
     private void Start()
     {
-        if (!MinigameResultData.HasPending)
+        // returns true after coming from a minigame
+        if (!MinigameResultData.HasPending())
             return;
 
         LastMinigameId = MinigameResultData.MinigameId;
         LastOutcome = MinigameResultData.Outcome;
-        MinigameResultData.Clear();        // consume it so reloads don't repeat the reward
+        MinigameResultData.Clear();
 
-        StartCoroutine(ReturnSequence(LastOutcome));
+        StartCoroutine(ReturnThenTalk(LastOutcome));
     }
 
     private IEnumerator ReturnSequence(MinigameOutcome outcome)
@@ -45,17 +46,17 @@ public class MinigameReturnHandler : MonoBehaviour
             case MinigameOutcome.Good: onGood.Invoke(); break;
             case MinigameOutcome.Okay: onOkay.Invoke(); break;
             case MinigameOutcome.Bad: onBad.Invoke(); break;
+            case MinigameOutcome.Terrible: onTerrible.Invoke(); break;
         }
 
-        bool won = outcome == MinigameOutcome.Good
-                || (okayCountsAsWin && outcome == MinigameOutcome.Okay);
+        bool won = outcome == MinigameOutcome.Good || outcome == MinigameOutcome.Okay;
 
         // Only the first win of each minigame pays out.
-        if (!won || MinigameResultData.HasBeenRewarded(LastMinigameId))
+        if (!won || GameState.HasBeenRewarded(LastMinigameId))
             yield break;                   // no reward, no freeze
 
         // you win
-        MinigameResultData.MarkRewarded(LastMinigameId);
+        GameState.MarkRewarded(LastMinigameId);
 
         // freeze player and begin giving a reward
         SetFrozen(true);
@@ -66,10 +67,11 @@ public class MinigameReturnHandler : MonoBehaviour
             Vector3 pos = player.position + Vector3.up * 0.5f;
             GameObject berry = Instantiate(strawberryPrefab, pos, Quaternion.identity);
 
-            // Reward berries aren't part of the level, so they shouldn't be remembered by position.
-            // This runs before the berry's Start(), so the flag is set in time.
             if (berry.TryGetComponent(out CollectableStrawberry collectable))
+            {
                 collectable.rememberCollected = false;
+                collectable.Collect();
+            }
 
             // TODO: add 1 strawberry to your inventory/counter here if you have one.
             yield return new WaitForSeconds(spawnInterval);
@@ -77,6 +79,28 @@ public class MinigameReturnHandler : MonoBehaviour
 
         yield return new WaitForSeconds(settleTime);
         SetFrozen(false);
+    }
+
+    private IEnumerator ReturnThenTalk(MinigameOutcome outcome)
+    {
+        DialogueUI.Instance.canTalk = false;
+
+        // Wait for the fade-in to finish.
+        yield return new WaitForSeconds(startDelay);
+
+        // Show the NPC's response first.
+        DialogueUI.Instance.ShowResult(LastMinigameId, outcome);
+
+        // Wait until the result dialogue has finished.
+        while (DialogueUI.Instance.IsTalking)
+        {
+            yield return null;
+        }
+
+        // Now give the reward, if there is one.
+        yield return ReturnSequence(outcome);
+
+        DialogueUI.Instance.canTalk = true;
     }
 
     private void SetFrozen(bool frozen)
