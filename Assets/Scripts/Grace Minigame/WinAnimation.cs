@@ -1,7 +1,7 @@
 using System.Collections;
 using UnityEngine;
 
-// Put this on any active object in the scene. Call Play() when the player wins.
+// I put this on the WinScreen. Play() gets called by MovieMinigame.cs when the player wins.
 public class WinAnimation : MonoBehaviour
 {
     public CanvasGroup winImage;            // the win image (needs a CanvasGroup on it)
@@ -26,6 +26,7 @@ public class WinAnimation : MonoBehaviour
         resultsButton.blocksRaycasts = false;
     }
 
+    // only gets called by MovieMinigame.cs when the player wins
     public void Play()
     {
         if (playing)
@@ -52,9 +53,12 @@ public class WinAnimation : MonoBehaviour
             AudioManager.Instance.PlayMusic(winMusic);
         }
 
-        // UIFade uses unscaled time, so these still play while the game is frozen
+        
         yield return UIFade.Fade(winImage, 0f, 1f, imageFadeTime);
-        Time.timeScale = 1f;   // freeze the game
+
+        // setting Time.timeScale to 1 here lets us pause again if we want to replay after winning
+        Time.timeScale = 1f;
+
         yield return UIFade.Fade(resultsButton, 0f, 1f, buttonFadeTime);
 
         // now the button can be seen and clicked

@@ -2078,6 +2078,10 @@ PrefabInstance:
       propertyPath: cameraTransform
       value: 
       objectReference: {fileID: 1281876321}
+    - target: {fileID: 3153824729610651360, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 2afc56c9946418f4ab941d15552b4a6e, type: 2}
     - target: {fileID: 3964209471565178618, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
       propertyPath: m_Controller
       value: 
@@ -2145,6 +2149,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4684479998276733518, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1831303217}
+    - targetCorrespondingSourceObject: {fileID: 4684479998276733518, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1831303218}
     - targetCorrespondingSourceObject: {fileID: 4671574964223521873, guid: 737965a39f4b8bc4ab50ba0f8d0a7393, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1816933574}
@@ -8673,7 +8680,7 @@ MeshCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1101218042}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 8e85f4f21fb80454b87a0f72396bed1c, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -15898,18 +15905,6 @@ MonoBehaviour:
   spawnInterval: 0.15
   startDelay: 0.75
   settleTime: 0.5
-  onGood:
-    m_PersistentCalls:
-      m_Calls: []
-  onOkay:
-    m_PersistentCalls:
-      m_Calls: []
-  onBad:
-    m_PersistentCalls:
-      m_Calls: []
-  onTerrible:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!4 &1702264619
 Transform:
   m_ObjectHideFlags: 0
@@ -16648,6 +16643,47 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fe17ea80729def4dae8a6fe5d8ebc17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RestorePlayerPosition
+--- !u!218 &1831303218
+Terrain:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 281146478}
+  m_Enabled: 1
+  serializedVersion: 6
+  m_TerrainData: {fileID: 0}
+  m_TreeDistance: 5000
+  m_TreeBillboardDistance: 50
+  m_TreeCrossFadeLength: 5
+  m_TreeMaximumFullLODCount: 50
+  m_DetailObjectDistance: 80
+  m_DetailObjectDensity: 1
+  m_HeightmapPixelError: 5
+  m_SplatMapDistance: 1000
+  m_HeightmapMinimumLODSimplification: 0
+  m_HeightmapMaximumLOD: 0
+  m_ShadowCastingMode: 2
+  m_DrawHeightmap: 1
+  m_DrawInstanced: 0
+  m_DrawTreesAndFoliage: 1
+  m_StaticShadowCaster: 0
+  m_IgnoreQualitySettings: 0
+  m_ReflectionProbeUsage: 1
+  m_MaterialTemplate: {fileID: 0}
+  m_BakeLightProbesForTrees: 1
+  m_PreserveTreePrototypeLayers: 0
+  m_DeringLightProbesForTrees: 1
+  m_ReceiveGI: 1
+  m_ScaleInLightmap: 1
+  m_LightmapParameters: {fileID: 15203, guid: 0000000000000000f000000000000000, type: 0}
+  m_GroupingID: 0
+  m_RenderingLayerMask: 1
+  m_AllowAutoConnect: 0
+  m_EnableHeightmapRayTracing: 1
+  m_EnableTreesAndDetailsRayTracing: 0
+  m_EnableHeightmapLODFrustumCulling: 1
+  m_TreeMotionVectorModeOverride: 3
 --- !u!1 &1832173950
 GameObject:
   m_ObjectHideFlags: 0

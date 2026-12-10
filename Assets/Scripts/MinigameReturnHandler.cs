@@ -16,12 +16,6 @@ public class MinigameReturnHandler : MonoBehaviour
     public float startDelay = 0.75f;       // lets the fade-in and position restore finish
     public float settleTime = 0.75f;        // wait after the last drop before unfreezing
 
-    [Header("Reactions")]
-    public UnityEvent onGood;
-    public UnityEvent onOkay;
-    public UnityEvent onBad;
-    public UnityEvent onTerrible;
-
     // Other Level1 scripts can read these after arrival (e.g. to change dialogue).
     public static string LastMinigameId = "";
     public static MinigameOutcome LastOutcome = MinigameOutcome.None;
@@ -41,14 +35,6 @@ public class MinigameReturnHandler : MonoBehaviour
 
     private IEnumerator ReturnSequence(MinigameOutcome outcome)
     {
-        switch (outcome)
-        {
-            case MinigameOutcome.Good: onGood.Invoke(); break;
-            case MinigameOutcome.Okay: onOkay.Invoke(); break;
-            case MinigameOutcome.Bad: onBad.Invoke(); break;
-            case MinigameOutcome.Terrible: onTerrible.Invoke(); break;
-        }
-
         bool won = outcome == MinigameOutcome.Good || outcome == MinigameOutcome.Okay;
 
         // Only the first win of each minigame pays out.

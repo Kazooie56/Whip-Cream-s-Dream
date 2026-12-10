@@ -103,9 +103,7 @@ public class DialogueUI : MonoBehaviour
     // Called by MinigameReturnHandler after coming back from a minigame.
     public void ShowResult(string minigameId, MinigameOutcome outcome)
     {
-        Debug.Log("ShowResult called");        // first line inside ShowResult
-
-        // find the NPC whose minigame this was
+        // checks every NPC and finds the one that matches the minigame Id passed in
         NPC npc = null;
         foreach (NPC n in FindObjectsByType<NPC>(FindObjectsSortMode.None))
         {
@@ -186,8 +184,6 @@ public class DialogueUI : MonoBehaviour
 
     private void EndConversation()
     {
-        Debug.Log("EndConversation called");   // first line inside EndConversation
-
         state = State.Idle;
 
         dialoguePanel.SetActive(false);
